@@ -1,4 +1,4 @@
-image: /root/csci_420_robotics_labs/lab7_ws/src/flightcontroller/maps/map_medium0.png
+image: map_medium0.png
 resolution: 1
 origin: [-10.0, -10.0, 0.0]
 occupied_thresh: 0.65
